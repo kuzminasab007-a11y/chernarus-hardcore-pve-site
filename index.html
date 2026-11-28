@@ -47,12 +47,30 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 @media(max-width:800px){.mission-wrap{grid-template-columns:1fr}.location-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.location-grid{grid-template-columns:1fr}.mission-card,.board{padding:22px}}
 
+
+.trade-layout{display:grid;grid-template-columns:1.05fr .95fr;gap:16px;align-items:stretch}
+.trade-photo{min-height:420px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#18231b;position:relative}
+.trade-photo img{width:100%;height:100%;min-height:420px;object-fit:cover;display:block}
+.trade-photo:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(0deg,#0d120fbf,transparent);pointer-events:none}
+.trade-photo-label{position:absolute;z-index:1;left:20px;bottom:18px;color:#f0f5ef;font-size:11px;letter-spacing:.16em;font-weight:850;text-transform:uppercase}
+.trade-info{background:linear-gradient(145deg,#1b2a20,#121914);border:1px solid #39513e;border-radius:16px;padding:30px}
+.trade-info h3{font-size:clamp(25px,3vw,34px);line-height:1.08;margin:10px 0 14px}
+.trade-info p{color:#bdc9bf;font-size:14px}
+.trade-points{display:grid;gap:0;margin:20px 0}
+.trade-point{display:flex;gap:12px;padding:13px 0;border-bottom:1px solid #ffffff14}
+.trade-point:last-child{border-bottom:0}
+.trade-point b{color:var(--green);font-size:12px;min-width:24px}
+.trade-point strong{display:block;font-size:14px}
+.trade-point span{display:block;color:var(--muted);font-size:12px}
+.trade-disclaimer{font-size:12px;color:#89968d;margin-top:16px}
+@media(max-width:800px){.trade-layout{grid-template-columns:1fr}.trade-photo,.trade-photo img{min-height:360px}}
+
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="#home"><span class="mark">☣</span><span>CHERNARUS<small>HARDCORE PvE · DAYZ PC</small></span></a>
-<nav class="links" id="navlinks"><a href="#about">О сервере</a><a href="#monitor">Мониторинг</a><a href="#rules">Правила</a><a href="#map">Карта</a><a href="#news">Новости</a><a href="#survival">Задания</a><a href="#donate">Поддержка</a></nav>
+<nav class="links" id="navlinks"><a href="#about">О сервере</a><a href="#monitor">Мониторинг</a><a href="#rules">Правила</a><a href="#map">Карта</a><a href="#trade-zone">Торговля</a><a href="#news">Новости</a><a href="#survival">Задания</a><a href="#donate">Поддержка</a></nav>
 <a class="nav-cta" href="#monitor">ИГРАТЬ СЕЙЧАС ↗</a><button class="menu" id="menu" aria-label="Открыть меню">☰</button>
 </div></header>
 <main>
@@ -90,7 +108,33 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 <div style="padding:14px 20px;color:var(--muted);font-size:12px">На карте можно найти координаты через поиск (Shift + Q). Введите <strong style="color:var(--green)">6500, 5600</strong>, чтобы перейти к району замка Zub. Встроенная карта сторонняя; отметка торговой зоны указана здесь в карточке, поскольку WOBO не предоставляет нам готовую ссылку с подтверждённым пользовательским пином.</div>
 </div>
 </div></section>
-<section id="rules"><div class="wrap"><div class="section-head"><div><div class="kicker">04 / Кодекс выжившего</div><h2>ПРАВИЛА СЕРВЕРА</h2></div><p>Уважай других игроков и поддерживай атмосферу честного PvE-выживания.</p></div>
+
+<section id="trade-zone"><div class="wrap">
+  <div class="section-head"><div><div class="kicker">04 / Территория сообщества</div><h2>ТОРГОВАЯ ЗОНА<br>У ZUB</h2></div><p>Место встречи выживших, обмена ресурсами и общения. Здесь начинается торговая жизнь нашего сообщества.</p></div>
+  <div class="trade-layout">
+    <div class="trade-photo">
+      <img src="trade-zone.png" alt="Торговая зона сервера Chernarus Hardcore PvE рядом с Zub Castle" loading="lazy">
+      <div class="trade-photo-label">НАША ТОРГОВАЯ ЗОНА · CHERNARUS</div>
+    </div>
+    <div class="trade-info">
+      <div class="kicker">COMMUNITY SAFE MEETING POINT</div>
+      <h3>Место, где выжившие встречаются</h3>
+      <p>На снимке — постройки рядом с Zub, которые используются нашим сервером как торговая зона. Запомни это место и согласуй детали встречи с другими игроками.</p>
+      <div class="trade-points">
+        <div class="trade-point"><b>01</b><div><strong>Торговля и обмен</strong><span>Используй площадку для встреч и обмена предметами по правилам сервера.</span></div></div>
+        <div class="trade-point"><b>02</b><div><strong>Уважай других игроков</strong><span>Соблюдай порядок, не мешай торговле и следуй указаниям администрации.</span></div></div>
+        <div class="trade-point"><b>03</b><div><strong>Уточняй условия заранее</strong><span>Актуальные ограничения и правила посещения уточняй у администрации или в сообществе.</span></div></div>
+      </div>
+      <div class="actions">
+        <a class="btn" href="https://wobo.tools/dayz-map-tool?map=chernarus" target="_blank" rel="noopener">ОТКРЫТЬ КАРТУ ↗</a>
+        <a class="btn secondary" href="https://lolka.gg/wR35qYxdI" target="_blank" rel="noopener">СООБЩЕСТВО ↗</a>
+      </div>
+      <p class="trade-disclaimer">Фото предоставлено администрацией сервера. Точная отметка на карте, режим безопасности и полный регламент торговой зоны будут добавлены после подтверждения администрации.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="rules"><div class="wrap"><div class="section-head"><div><div class="kicker">05 / Кодекс выжившего</div><h2>ПРАВИЛА СЕРВЕРА</h2></div><p>Уважай других игроков и поддерживай атмосферу честного PvE-выживания.</p></div>
 <div class="split"><div>
 <div class="rule"><b>01</b><div><strong>Уважение прежде всего</strong><span>Запрещены оскорбления, травля и токсичное поведение.</span></div></div>
 <div class="rule"><b>02</b><div><strong>Никакого гриферства</strong><span>Не уничтожай чужой игровой прогресс и постройки.</span></div></div>
@@ -101,7 +145,7 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 <div class="rule"><b>06</b><div><strong>Проверяй обновления</strong><span>Актуальные дополнения к правилам публикуются в сообществе.</span></div></div>
 </div></div><p class="note">Это стартовый шаблон правил. Перед публикацией замените его на утверждённые правила вашего сервера.</p>
 </div></section>
-<section id="news"><div class="wrap"><div class="section-head"><div><div class="kicker">05 / Последние события</div><h2>НОВОСТИ ПРОЕКТА</h2></div><p>Важные объявления, обновления и события сообщества.</p></div>
+<section id="news"><div class="wrap"><div class="section-head"><div><div class="kicker">06 / Последние события</div><h2>НОВОСТИ ПРОЕКТА</h2></div><p>Важные объявления, обновления и события сообщества.</p></div>
 <div class="news">
 <article class="card news-card"><div class="news-img">＋</div><div class="news-body"><small>ОБЪЯВЛЕНИЕ</small><h3>Добро пожаловать на сервер</h3><p>Сервер [RU] Chernarus Hardcore PvE открыт для выживших. Подключайся и начинай свою историю.</p></div></article>
 <article class="card news-card"><div class="news-img">⚙</div><div class="news-body"><small>ОБНОВЛЕНИЕ</small><h3>Изменения и улучшения</h3><p>Публикуйте здесь информацию об обновлениях и новых возможностях.</p></div></article>
@@ -109,7 +153,7 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 </div></div></section>
 
 <section id="survival"><div class="wrap">
-  <div class="section-head"><div><div class="kicker">06 / Протокол выжившего</div><h2>ТВОЯ СЛЕДУЮЩАЯ<br>ИСТОРИЯ</h2></div><p>Выбирай себе испытание, исследуй Чернарусь и делись впечатлениями с сообществом.</p></div>
+  <div class="section-head"><div><div class="kicker">07 / Протокол выжившего</div><h2>ТВОЯ СЛЕДУЮЩАЯ<br>ИСТОРИЯ</h2></div><p>Выбирай себе испытание, исследуй Чернарусь и делись впечатлениями с сообществом.</p></div>
   <div class="mission-wrap">
     <article class="mission-card">
       <div class="mission-label">СЛУЧАЙНОЕ ЗАДАНИЕ · COMMUNITY CHALLENGE</div>
@@ -142,7 +186,7 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
   <p class="portal-note">Важно: задания и ориентиры — развлекательные идеи для игроков. Они не запускаются автоматически на игровом сервере, не выдают награды и не отражают подтверждённое состояние локаций.</p>
 </div></section>
 
-<section id="donate"><div class="wrap"><div class="section-head"><div><div class="kicker">07 / Поддержка проекта</div><h2>ПОМОГИ СЕРВЕРУ<br>РАЗВИВАТЬСЯ</h2></div><p>Поддержка сообщества помогает оплачивать инфраструктуру и развивать игровой мир.</p></div>
+<section id="donate"><div class="wrap"><div class="section-head"><div><div class="kicker">08 / Поддержка проекта</div><h2>ПОМОГИ СЕРВЕРУ<br>РАЗВИВАТЬСЯ</h2></div><p>Поддержка сообщества помогает оплачивать инфраструктуру и развивать игровой мир.</p></div>
 <div class="donate"><article class="card"><span class="tag">Поддержка</span><h3>Выживший</h3><div class="price">От  — ₽</div><p>Добровольная поддержка проекта.</p><ul><li>Благодарность команды</li><li>Вклад в развитие сервера</li></ul><a class="btn secondary" href="#community">ПОДДЕРЖАТЬ</a></article>
 <article class="card"><span class="tag">Сообщество</span><h3>Партнёр проекта</h3><div class="price">Обсуждается</div><p>Для тех, кто хочет помочь проекту на постоянной основе.</p><ul><li>Связь с администрацией</li><li>Обсуждение формата поддержки</li></ul><a class="btn secondary" href="#community">СВЯЗАТЬСЯ</a></article></div>
 <p class="note">Цены, способы оплаты и состав предложений не заполнены. Не добавляйте платные игровые преимущества, пока не определите их правила и баланс.</p>
