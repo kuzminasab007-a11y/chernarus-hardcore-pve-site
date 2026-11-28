@@ -20,12 +20,39 @@ section{padding:92px 0}.section-head{display:flex;justify-content:space-between;
 footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 @media(max-width:800px){.links{display:none;position:absolute;top:76px;left:0;right:0;padding:20px;background:#0d120f;flex-direction:column;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero{min-height:610px}.grid,.news{grid-template-columns:1fr 1fr}.monitor{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:14px}.community{display:block}.community .btn{margin-top:22px}}
 @media(max-width:560px){.wrap{width:min(var(--max),calc(100% - 28px))}.hero-content{padding:70px 0}.lead{font-size:16px}.hero-meta{gap:17px;margin-top:38px}.grid,.news,.split,.donate{grid-template-columns:1fr}section{padding:68px 0}.card{padding:21px}.community{padding:28px}.community h2{font-size:28px}.ip{font-size:12px}}
+
+/* Survival portal additions */
+.mission-wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:14px}
+.mission-card{background:linear-gradient(135deg,#203126,#111a14 75%);border:1px solid #49634d;border-radius:16px;padding:30px;position:relative;overflow:hidden}
+.mission-card:after{content:"☣";position:absolute;right:22px;top:8px;font-size:110px;line-height:1;color:#a6d6a510;pointer-events:none}
+.mission-card>*{position:relative;z-index:1}
+.mission-label{font-size:10px;letter-spacing:.18em;color:var(--green);font-weight:850;text-transform:uppercase}
+.mission-card h3{font-size:clamp(23px,3vw,34px);line-height:1.1;margin:13px 0}
+.mission-card p{color:#bdc9bf;max-width:620px}
+.mission-meta{display:flex;gap:18px;flex-wrap:wrap;margin:20px 0;color:var(--muted);font-size:12px}
+.mission-meta strong{display:block;color:var(--text);font-size:14px;margin-top:3px}
+.mission-actions{display:flex;gap:10px;flex-wrap:wrap}
+.board{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:25px}
+.board-item{padding:14px 0;border-bottom:1px solid var(--line)}
+.board-item:last-child{border:0;padding-bottom:0}
+.board-item small{color:var(--green);font-size:10px;letter-spacing:.12em;font-weight:800}
+.board-item strong{display:block;margin:4px 0}
+.board-item p{margin:0;color:var(--muted);font-size:13px}
+.location-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.location-card{border:1px solid var(--line);border-radius:14px;background:var(--panel);padding:22px}
+.location-card .loc-icon{font-size:25px;margin-bottom:12px}
+.location-card h3{margin:0 0 7px;font-size:17px}
+.location-card p{margin:0;color:var(--muted);font-size:13px}
+.portal-note{color:#87958b;font-size:12px;margin-top:16px}
+@media(max-width:800px){.mission-wrap{grid-template-columns:1fr}.location-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.location-grid{grid-template-columns:1fr}.mission-card,.board{padding:22px}}
+
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="#home"><span class="mark">☣</span><span>CHERNARUS<small>HARDCORE PvE · DAYZ PC</small></span></a>
-<nav class="links" id="navlinks"><a href="#about">О сервере</a><a href="#monitor">Мониторинг</a><a href="#rules">Правила</a><a href="#map">Карта</a><a href="#news">Новости</a><a href="#donate">Поддержка</a></nav>
+<nav class="links" id="navlinks"><a href="#about">О сервере</a><a href="#monitor">Мониторинг</a><a href="#rules">Правила</a><a href="#map">Карта</a><a href="#news">Новости</a><a href="#survival">Задания</a><a href="#donate">Поддержка</a></nav>
 <a class="nav-cta" href="#monitor">ИГРАТЬ СЕЙЧАС ↗</a><button class="menu" id="menu" aria-label="Открыть меню">☰</button>
 </div></header>
 <main>
@@ -80,7 +107,42 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 <article class="card news-card"><div class="news-img">⚙</div><div class="news-body"><small>ОБНОВЛЕНИЕ</small><h3>Изменения и улучшения</h3><p>Публикуйте здесь информацию об обновлениях и новых возможностях.</p></div></article>
 <article class="card news-card"><div class="news-img">⌁</div><div class="news-body"><small>СКОРО</small><h3>Новые события</h3><p>Скоро на сервере появятся игровые события. Следи за анонсами и готовься к новым испытаниям.</p></div></article>
 </div></div></section>
-<section id="donate"><div class="wrap"><div class="section-head"><div><div class="kicker">06 / Поддержка проекта</div><h2>ПОМОГИ СЕРВЕРУ<br>РАЗВИВАТЬСЯ</h2></div><p>Поддержка сообщества помогает оплачивать инфраструктуру и развивать игровой мир.</p></div>
+
+<section id="survival"><div class="wrap">
+  <div class="section-head"><div><div class="kicker">06 / Протокол выжившего</div><h2>ТВОЯ СЛЕДУЮЩАЯ<br>ИСТОРИЯ</h2></div><p>Выбирай себе испытание, исследуй Чернарусь и делись впечатлениями с сообществом.</p></div>
+  <div class="mission-wrap">
+    <article class="mission-card">
+      <div class="mission-label">СЛУЧАЙНОЕ ЗАДАНИЕ · COMMUNITY CHALLENGE</div>
+      <h3 id="mission-title">Экспедиция в неизвестность</h3>
+      <p id="mission-desc">Подготовь запас еды и воды, выбери маршрут и исследуй незнакомую местность. Вернись с историей своего путешествия.</p>
+      <div class="mission-meta">
+        <div>ТИП<strong id="mission-type">Исследование</strong></div>
+        <div>СЛОЖНОСТЬ<strong id="mission-difficulty">Средняя</strong></div>
+        <div>ФОРМАТ<strong>Для сообщества</strong></div>
+      </div>
+      <div class="mission-actions">
+        <button class="btn" id="new-mission" type="button">НОВОЕ ЗАДАНИЕ ↻</button>
+        <a class="btn secondary" href="https://lolka.gg/wR35qYxdI" target="_blank" rel="noopener">ОБСУДИТЬ В LOLKA ↗</a>
+      </div>
+    </article>
+    <aside class="board">
+      <div class="kicker">ДОСКА ОБЪЯВЛЕНИЙ</div>
+      <h3 style="margin:8px 0 4px;font-size:22px">Сводка выживших</h3>
+      <div class="board-item"><small>СООБЩЕСТВО</small><strong>Держимся вместе</strong><p>Знакомься с другими игроками, ищи напарников и делись полезной информацией в Lolka.</p></div>
+      <div class="board-item"><small>ТОРГОВЛЯ</small><strong>Точка встречи — Zub Castle</strong><p>Торговая зона указана на карте сайта. Перед поездкой уточняй действующие правила у администрации.</p></div>
+      <div class="board-item"><small>СКОРО</small><strong>Игровые события</strong><p>Анонсы мероприятий появятся здесь и в сообществе, когда администрация определит даты.</p></div>
+    </aside>
+  </div>
+  <div class="section-head" style="margin:42px 0 18px"><div><div class="kicker">ОРИЕНТИРЫ</div><h2 style="font-size:30px">МЕСТА ДЛЯ ИССЛЕДОВАНИЯ</h2></div><p>Идеи для маршрутов. Не являются официальными заданиями или подтверждёнными точками лута.</p></div>
+  <div class="location-grid">
+    <article class="location-card"><div class="loc-icon">🏰</div><h3>Zub Castle</h3><p>Торговая зона сообщества. Место для встреч и обмена ресурсами.</p></article>
+    <article class="location-card"><div class="loc-icon">🌲</div><h3>Лесные маршруты</h3><p>Планируй походы, следи за запасами и выбирай безопасный путь через леса.</p></article>
+    <article class="location-card"><div class="loc-icon">🏚️</div><h3>Заброшенные поселения</h3><p>Исследуй окрестности, проверяй здания и не забывай об осторожности.</p></article>
+  </div>
+  <p class="portal-note">Важно: задания и ориентиры — развлекательные идеи для игроков. Они не запускаются автоматически на игровом сервере, не выдают награды и не отражают подтверждённое состояние локаций.</p>
+</div></section>
+
+<section id="donate"><div class="wrap"><div class="section-head"><div><div class="kicker">07 / Поддержка проекта</div><h2>ПОМОГИ СЕРВЕРУ<br>РАЗВИВАТЬСЯ</h2></div><p>Поддержка сообщества помогает оплачивать инфраструктуру и развивать игровой мир.</p></div>
 <div class="donate"><article class="card"><span class="tag">Поддержка</span><h3>Выживший</h3><div class="price">От  — ₽</div><p>Добровольная поддержка проекта.</p><ul><li>Благодарность команды</li><li>Вклад в развитие сервера</li></ul><a class="btn secondary" href="#community">ПОДДЕРЖАТЬ</a></article>
 <article class="card"><span class="tag">Сообщество</span><h3>Партнёр проекта</h3><div class="price">Обсуждается</div><p>Для тех, кто хочет помочь проекту на постоянной основе.</p><ul><li>Связь с администрацией</li><li>Обсуждение формата поддержки</li></ul><a class="btn secondary" href="#community">СВЯЗАТЬСЯ</a></article></div>
 <p class="note">Цены, способы оплаты и состав предложений не заполнены. Не добавляйте платные игровые преимущества, пока не определите их правила и баланс.</p>
@@ -97,6 +159,27 @@ document.getElementById("copyip").addEventListener("click", async () => {
 });
 document.getElementById("menu").addEventListener("click",()=>document.getElementById("navlinks").classList.toggle("open"));
 document.querySelectorAll("#navlinks a").forEach(a=>a.addEventListener("click",()=>document.getElementById("navlinks").classList.remove("open")));
+
+
+const communityMissions = [
+  {title:"Экспедиция в неизвестность",desc:"Подготовь запас еды и воды, выбери маршрут и исследуй незнакомую местность. Вернись с историей своего путешествия.",type:"Исследование",difficulty:"Средняя"},
+  {title:"День без спешки",desc:"Проведи игровую сессию без лишнего риска: пополни запасы, приведи снаряжение в порядок и помоги другому выжившему.",type:"Выживание",difficulty:"Лёгкая"},
+  {title:"Следопыт",desc:"Выбери незнакомый район Чернаруси, изучи окрестности и составь для себя заметки о маршруте.",type:"Разведка",difficulty:"Средняя"},
+  {title:"Торговый караван",desc:"Подготовь товары для обмена и отправляйся к торговой зоне у Zub Castle, предварительно уточнив правила встречи.",type:"Торговля",difficulty:"Средняя"},
+  {title:"Возвращение с припасами",desc:"Организуй вылазку за необходимыми ресурсами. Главная цель — вернуться подготовленным и не потерять ориентиры.",type:"Снабжение",difficulty:"Высокая"},
+  {title:"Помощь выжившему",desc:"Найди напарника или предложи помощь игроку из сообщества. Совместно выполните небольшую игровую цель.",type:"Командная игра",difficulty:"Лёгкая"}
+];
+let lastMissionIndex = -1;
+document.getElementById("new-mission").addEventListener("click", () => {
+  let index = Math.floor(Math.random() * communityMissions.length);
+  if (communityMissions.length > 1 && index === lastMissionIndex) index = (index + 1) % communityMissions.length;
+  lastMissionIndex = index;
+  const mission = communityMissions[index];
+  document.getElementById("mission-title").textContent = mission.title;
+  document.getElementById("mission-desc").textContent = mission.desc;
+  document.getElementById("mission-type").textContent = mission.type;
+  document.getElementById("mission-difficulty").textContent = mission.difficulty;
+});
 
 async function refreshMonitor() {
   const note = document.getElementById("monitor-note");
