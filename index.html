@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101512">
+<title>[RU] Chernarus Hardcore PvE — DayZ PC</title>
+<meta name="description" content="Официальный сайт DayZ-сервера [RU] Chernarus Hardcore PvE. Выживание, сообщество, правила и новости.">
+<style>
+:root{--bg:#0d120f;--panel:#151d18;--panel2:#1b261f;--line:#2a382e;--text:#edf2ed;--muted:#a0ada3;--green:#a6d6a5;--green2:#6eaa78;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:#0d120fe8;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff12}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.08em}.mark{width:34px;height:34px;border:1px solid var(--green2);border-radius:10px;display:grid;place-items:center;color:var(--green);font-size:18px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.18em;font-weight:600}.links{display:flex;gap:25px;color:#c3cdc5;font-size:13px}.links a:hover{color:var(--green)}.nav-cta,.btn{border:1px solid var(--green2);border-radius:9px;padding:11px 16px;color:#0c160e;background:var(--green);font-weight:800;font-size:13px;display:inline-flex;align-items:center;justify-content:center;gap:8px}.nav-cta:hover,.btn:hover{background:#c2e8bf}.btn.secondary{background:transparent;color:var(--text);border-color:var(--line)}.menu{display:none;background:none;border:0;color:white;font-size:24px}
+.hero{min-height:660px;display:flex;align-items:center;position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:linear-gradient(90deg,#0d120f 0%,#0d120fe8 35%,#0d120f70 72%,#0d120f90 100%),linear-gradient(0deg,#0d120f 0%,transparent 42%),url('https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=2200&q=85') center/cover}
+.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 75% 40%,#8ebf8b20,transparent 45%);pointer-events:none}.hero-content{position:relative;z-index:1;padding:90px 0;max-width:730px}.eyebrow{display:flex;align-items:center;gap:10px;color:var(--green);font-size:11px;letter-spacing:.22em;font-weight:800;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 15px var(--green)}h1{font-size:clamp(48px,8vw,94px);line-height:.98;letter-spacing:-.065em;margin:24px 0 18px;font-weight:900}h1 span{display:block;color:var(--green)}.lead{max-width:580px;color:#c0cbc2;font-size:18px;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}.hero-meta{display:flex;gap:30px;margin-top:55px;flex-wrap:wrap}.meta{border-left:1px solid var(--green2);padding-left:13px}.meta strong{display:block;font-size:20px}.meta span{color:var(--muted);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+section{padding:92px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:32px}.kicker{color:var(--green);font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:800}.section-head h2{font-size:clamp(30px,4vw,48px);letter-spacing:-.045em;line-height:1.05;margin:10px 0 0}.section-head p{color:var(--muted);max-width:430px;margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:25px}.card .icon{width:42px;height:42px;border-radius:11px;background:#a6d6a515;color:var(--green);display:grid;place-items:center;font-size:20px;margin-bottom:22px}.card h3{margin:0 0 8px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}.monitor{display:grid;grid-template-columns:1.2fr 1fr;gap:14px}.server-card{background:linear-gradient(135deg,#1c2a20,#131a16);border:1px solid #39513e;border-radius:15px;padding:30px}.status{display:inline-flex;gap:8px;align-items:center;color:var(--green);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.1em}.server-card h3{font-size:26px;margin:18px 0 5px}.server-card p{color:var(--muted);margin:0 0 24px}.ip{background:#0b100d;border:1px solid var(--line);border-radius:9px;padding:13px 15px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-family:ui-monospace,monospace}.copy{border:0;background:#26392b;color:var(--green);padding:8px 11px;border-radius:7px;font-size:12px;font-weight:800}.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}.stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}.stat strong{font-size:30px;display:block}.stat span{color:var(--muted);font-size:12px}.note{font-size:12px;color:#849188;margin-top:12px}
+.mapbox{min-height:290px;border:1px solid var(--line);border-radius:16px;overflow:hidden;position:relative;background:linear-gradient(135deg,#26372c,#17221b 55%,#314536);display:flex;align-items:center;justify-content:center;text-align:center;padding:30px}.mapbox:before{content:"";position:absolute;inset:0;opacity:.22;background-image:linear-gradient(30deg,transparent 48%,#a6d6a5 49%,transparent 50%),linear-gradient(120deg,transparent 48%,#a6d6a5 49%,transparent 50%);background-size:55px 55px}.map-inner{position:relative;max-width:540px}.map-inner h3{font-size:28px;margin:0 0 8px}.map-inner p{color:#bdc9bf;margin:0 0 18px}.split{display:grid;grid-template-columns:1fr 1fr;gap:14px}.rule{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}.rule b{color:var(--green);font-size:12px}.rule strong{display:block}.rule span{color:var(--muted);font-size:13px}
+.news{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.news-card{padding:0;overflow:hidden}.news-img{height:150px;background:linear-gradient(135deg,#2c4933,#101712);display:grid;place-items:center;color:#b9d8b7;font-size:34px}.news-body{padding:21px}.news-body small{color:var(--green);font-size:10px;letter-spacing:.12em}.news-body h3{margin:8px 0;font-size:17px}.news-body p{margin:0;color:var(--muted);font-size:13px}
+.donate{display:grid;grid-template-columns:1fr 1fr;gap:14px}.donate .card{position:relative}.tag{display:inline-block;color:var(--green);font-size:10px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;margin-bottom:14px}.price{font-size:27px;font-weight:850;margin:12px 0}.card ul{padding-left:18px;color:var(--muted);font-size:13px}
+.community{background:linear-gradient(120deg,#1b2b20,#111813);border:1px solid #39513e;border-radius:18px;padding:42px;display:flex;align-items:center;justify-content:space-between;gap:25px}.community h2{font-size:34px;line-height:1.05;margin:8px 0}.community p{color:var(--muted);margin:0;max-width:520px}
+footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:800px){.links{display:none;position:absolute;top:76px;left:0;right:0;padding:20px;background:#0d120f;flex-direction:column;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero{min-height:610px}.grid,.news{grid-template-columns:1fr 1fr}.monitor{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:14px}.community{display:block}.community .btn{margin-top:22px}}
+@media(max-width:560px){.wrap{width:min(var(--max),calc(100% - 28px))}.hero-content{padding:70px 0}.lead{font-size:16px}.hero-meta{gap:17px;margin-top:38px}.grid,.news,.split,.donate{grid-template-columns:1fr}section{padding:68px 0}.card{padding:21px}.community{padding:28px}.community h2{font-size:28px}.ip{font-size:12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="mark">☣</span><span>CHERNARUS<small>HARDCORE PvE · DAYZ PC</small></span></a>
+<nav class="links" id="navlinks"><a href="#about">О сервере</a><a href="#monitor">Мониторинг</a><a href="#rules">Правила</a><a href="#map">Карта</a><a href="#news">Новости</a><a href="#donate">Поддержка</a></nav>
+<a class="nav-cta" href="#monitor">ИГРАТЬ СЕЙЧАС ↗</a><button class="menu" id="menu" aria-label="Открыть меню">☰</button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="hero-content">
+<div class="eyebrow"><span class="dot"></span> РУССКОЯЗЫЧНОЕ СООБЩЕСТВО · PC</div>
+<h1>ВЫЖИВАНИЕ.<span>БЕЗ КОМПРОМИССОВ.</span></h1>
+<p class="lead">[RU] Chernarus Hardcore PvE — мир, где важны подготовка, осторожность и взаимопомощь. Найди свой путь среди руин Чернаруси.</p>
+<div class="actions"><a class="btn" href="#monitor">ПРИСОЕДИНИТЬСЯ <span>↗</span></a><a class="btn secondary" href="#about">УЗНАТЬ О СЕРВЕРЕ</a></div>
+<div class="hero-meta"><div class="meta"><strong>PvE</strong><span>Игровой режим</span></div><div class="meta"><strong>PC</strong><span>Платформа</span></div><div class="meta"><strong>RU</strong><span>Язык общения</span></div></div>
+</div></div></section>
+<section id="about"><div class="wrap"><div class="section-head"><div><div class="kicker">01 / Философия сервера</div><h2>СВОЯ ИСТОРИЯ<br>В ЧЕРНАРУСИ</h2></div><p>Хардкорное PvE-выживание с упором на атмосферу DayZ, исследование мира и игру вместе с другими выжившими.</p></div>
+<div class="grid">
+<article class="card"><div class="icon">⌖</div><h3>Исследуй</h3><p>Изучай локации, ищи ресурсы и открывай для себя каждый уголок Чернаруси.</p></article>
+<article class="card"><div class="icon">⚒</div><h3>Выживай</h3><p>Следи за запасами, готовь снаряжение и планируй каждый выход за пределы убежища.</p></article>
+<article class="card"><div class="icon">♧</div><h3>Объединяйся</h3><p>Строй базу, помогай другим игрокам и становись частью сообщества.</p></article>
+<article class="card"><div class="icon">⚑</div><h3>Торговая зона у Zub</h3><p>Встречайся с другими выжившими, торгуй ресурсами и пополняй запасы у замка Zub.</p></article>
+</div></div></section>
+<section id="monitor"><div class="wrap"><div class="section-head"><div><div class="kicker">02 / Подключение</div><h2>ТВОЁ МЕСТО<br>ЖДЁТ ТЕБЯ</h2></div><p>Добавь сервер в избранное DayZ и присоединяйся к выживанию.</p></div>
+<div class="monitor"><div class="server-card"><div class="status"><span class="dot"></span> ДАННЫЕ ДЛЯ ПОДКЛЮЧЕНИЯ</div><h3>[RU] Chernarus Hardcore PvE</h3><p>DayZ · PC · PvE</p><div class="ip"><span id="serverip">185.135.81.252:2344</span><button class="copy" id="copyip">КОПИРОВАТЬ</button></div><div class="note">Адрес сервера для подключения. Нажми «Копировать», чтобы сохранить его.</div></div>
+<div class="stats">
+<div class="stat"><strong id="players">—</strong><span>Игроков онлайн</span></div>
+<div class="stat"><strong id="maxplayers">—</strong><span>Максимум слотов</span></div>
+<div class="stat"><strong id="ping">—</strong><span>Пинг / задержка</span></div>
+<div class="stat"><strong id="status">Проверка…</strong><span>Статус сервера</span></div>
+</div></div>
+<p class="note" id="monitor-note">Проверяем публичные данные мониторинга. Обновление выполняется примерно раз в минуту; если сервер не найден в базе мониторинга, показатели останутся недоступны.</p>
+</div></section>
+<section id="map"><div class="wrap"><div class="section-head"><div><div class="kicker">03 / Территория</div><h2>ЧЕРНАРУСЬ —<br>ТВОЯ ЗОНА ВЫЖИВАНИЯ</h2></div><p>Отправляйся в путь подготовленным. Каждый маршрут начинается с правильного плана.</p></div>
+<div class="mapbox" style="display:block;padding:0;text-align:left;background:#101712">
+<div style="padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line)">
+<div><div class="kicker">ИНТЕРАКТИВНАЯ КАРТА CHERNARUS</div><strong style="font-size:18px">Торговая зона · Zub Castle</strong><div style="font-size:12px;color:var(--muted)">Координаты DayZ: X 6500 / Y 5600</div></div>
+<a class="btn secondary" href="https://wobo.tools/dayz-map-tool?map=chernarus" target="_blank" rel="noopener">ОТКРЫТЬ НА ВЕСЬ ЭКРАН ↗</a>
+</div>
+<iframe title="Интерактивная карта DayZ Chernarus" src="https://wobo.tools/dayz-map-tool?map=chernarus" loading="lazy" referrerpolicy="no-referrer" style="display:block;width:100%;height:520px;border:0;background:#17231b"></iframe>
+<div style="padding:14px 20px;color:var(--muted);font-size:12px">На карте можно найти координаты через поиск (Shift + Q). Введите <strong style="color:var(--green)">6500, 5600</strong>, чтобы перейти к району замка Zub. Встроенная карта сторонняя; отметка торговой зоны указана здесь в карточке, поскольку WOBO не предоставляет нам готовую ссылку с подтверждённым пользовательским пином.</div>
+</div>
+</div></section>
+<section id="rules"><div class="wrap"><div class="section-head"><div><div class="kicker">04 / Кодекс выжившего</div><h2>ПРАВИЛА СЕРВЕРА</h2></div><p>Уважай других игроков и поддерживай атмосферу честного PvE-выживания.</p></div>
+<div class="split"><div>
+<div class="rule"><b>01</b><div><strong>Уважение прежде всего</strong><span>Запрещены оскорбления, травля и токсичное поведение.</span></div></div>
+<div class="rule"><b>02</b><div><strong>Никакого гриферства</strong><span>Не уничтожай чужой игровой прогресс и постройки.</span></div></div>
+<div class="rule"><b>03</b><div><strong>Честная игра</strong><span>Читы, эксплойты и использование багов запрещены.</span></div></div>
+</div><div>
+<div class="rule"><b>04</b><div><strong>Береги атмосферу PvE</strong><span>Не провоцируй конфликты и соблюдай правила взаимодействия.</span></div></div>
+<div class="rule"><b>05</b><div><strong>Следуй указаниям администрации</strong><span>Спорные ситуации решаются через администрацию проекта.</span></div></div>
+<div class="rule"><b>06</b><div><strong>Проверяй обновления</strong><span>Актуальные дополнения к правилам публикуются в сообществе.</span></div></div>
+</div></div><p class="note">Это стартовый шаблон правил. Перед публикацией замените его на утверждённые правила вашего сервера.</p>
+</div></section>
+<section id="news"><div class="wrap"><div class="section-head"><div><div class="kicker">05 / Последние события</div><h2>НОВОСТИ ПРОЕКТА</h2></div><p>Важные объявления, обновления и события сообщества.</p></div>
+<div class="news">
+<article class="card news-card"><div class="news-img">＋</div><div class="news-body"><small>ОБЪЯВЛЕНИЕ</small><h3>Добро пожаловать на сервер</h3><p>Сервер [RU] Chernarus Hardcore PvE открыт для выживших. Подключайся и начинай свою историю.</p></div></article>
+<article class="card news-card"><div class="news-img">⚙</div><div class="news-body"><small>ОБНОВЛЕНИЕ</small><h3>Изменения и улучшения</h3><p>Публикуйте здесь информацию об обновлениях и новых возможностях.</p></div></article>
+<article class="card news-card"><div class="news-img">⌁</div><div class="news-body"><small>СКОРО</small><h3>Новые события</h3><p>Скоро на сервере появятся игровые события. Следи за анонсами и готовься к новым испытаниям.</p></div></article>
+</div></div></section>
+<section id="donate"><div class="wrap"><div class="section-head"><div><div class="kicker">06 / Поддержка проекта</div><h2>ПОМОГИ СЕРВЕРУ<br>РАЗВИВАТЬСЯ</h2></div><p>Поддержка сообщества помогает оплачивать инфраструктуру и развивать игровой мир.</p></div>
+<div class="donate"><article class="card"><span class="tag">Поддержка</span><h3>Выживший</h3><div class="price">От  — ₽</div><p>Добровольная поддержка проекта.</p><ul><li>Благодарность команды</li><li>Вклад в развитие сервера</li></ul><a class="btn secondary" href="#community">ПОДДЕРЖАТЬ</a></article>
+<article class="card"><span class="tag">Сообщество</span><h3>Партнёр проекта</h3><div class="price">Обсуждается</div><p>Для тех, кто хочет помочь проекту на постоянной основе.</p><ul><li>Связь с администрацией</li><li>Обсуждение формата поддержки</li></ul><a class="btn secondary" href="#community">СВЯЗАТЬСЯ</a></article></div>
+<p class="note">Цены, способы оплаты и состав предложений не заполнены. Не добавляйте платные игровые преимущества, пока не определите их правила и баланс.</p>
+</div></section>
+<section id="community"><div class="wrap"><div class="community"><div><div class="kicker">НЕ ВЫЖИВАЙ В ОДИНОЧКУ</div><h2>ТВОЁ СООБЩЕСТВО<br>НАЧИНАЕТСЯ ЗДЕСЬ</h2><p>Переходи в сообщество Lolka, знакомься с игроками, задавай вопросы администрации и следи за новостями сервера.</p></div><a class="btn" href="https://lolka.gg/wR35qYxdI" target="_blank" rel="noopener">ПЕРЕЙТИ В LOLKA ↗</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 [RU] CHERNARUS HARDCORE PvE</span><span>Неофициальный фанатский проект сообщества DayZ.</span><a href="#home">НАВЕРХ ↑</a></div></footer>
+<script>
+const SERVER_IP = "185.135.81.252:2344";
+document.getElementById("serverip").textContent = SERVER_IP;
+document.getElementById("copyip").addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText(SERVER_IP); document.getElementById("copyip").textContent = "СКОПИРОВАНО ✓"; }
+  catch(e) { alert("Не удалось скопировать. Адрес: " + SERVER_IP); }
+});
+document.getElementById("menu").addEventListener("click",()=>document.getElementById("navlinks").classList.toggle("open"));
+document.querySelectorAll("#navlinks a").forEach(a=>a.addEventListener("click",()=>document.getElementById("navlinks").classList.remove("open")));
+
+async function refreshMonitor() {
+  const note = document.getElementById("monitor-note");
+  try {
+    const response = await fetch("https://gsm.kuryzhev.cloud/api/search?q=185.135.81.252&limit=10", {cache:"no-store"});
+    if (!response.ok) throw new Error("monitor api unavailable");
+    const payload = await response.json();
+    const results = Array.isArray(payload.results) ? payload.results : [];
+    const server = results.find(item => item.game_id === "dayz" && item.ip === "185.135.81.252");
+    if (!server) {
+      document.getElementById("status").textContent = "Не найден";
+      document.getElementById("players").textContent = "—";
+      document.getElementById("maxplayers").textContent = "—";
+      document.getElementById("ping").textContent = "—";
+      note.textContent = "Публичный каталог пока не нашёл этот сервер по IP. Адрес подключения указан верно; для живого мониторинга потребуется добавить сервер в совместимый мониторинг или подключить серверный query API.";
+      return;
+    }
+    document.getElementById("status").textContent = server.online ? "Онлайн" : "Оффлайн";
+    document.getElementById("players").textContent = Number.isFinite(server.players) ? server.players : "—";
+    document.getElementById("maxplayers").textContent = Number.isFinite(server.max_players) ? server.max_players : "—";
+    document.getElementById("ping").textContent = Number.isFinite(server.latency) ? Math.round(server.latency) + " ms" : "—";
+    note.textContent = "Источник: GSM public server directory. Последняя проверка: " + (server.checked_at ? new Date(server.checked_at).toLocaleString("ru-RU") : "время не указано") + ". Обновление страницы мониторинга — примерно раз в минуту.";
+  } catch (error) {
+    document.getElementById("status").textContent = "Недоступен";
+    note.textContent = "Не удалось получить данные публичного мониторинга. IP и порт для подключения доступны выше; живые показатели не подменяются вымышленными значениями.";
+  }
+}
+refreshMonitor();
+setInterval(refreshMonitor, 60000);
+</script>
+</body></html>
